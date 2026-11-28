@@ -1,12 +1,16 @@
 <script setup>
 import { ref, computed } from 'vue'
 import ProductCard from './components/ProductCard.vue'
+import fone from './imagem/fone.svg'
+import mouse from './imagem/mouse.svg'
+import teclado from './imagem/teclado.svg'
+import mochila from './imagem/mochila.svg'
 
 const produtos = [
-  { id: 1, nome: 'Fone de Ouvido', preco: 299.9, imagem: 'images/fone.svg' },
-  { id: 2, nome: 'Mouse', preco: 89.9, imagem: 'images/mouse.svg' },
-  { id: 3, nome: 'Teclado', preco: 149.9, imagem: 'images/teclado.svg' },
-  { id: 4, nome: 'Mochila', preco: 99.9, imagem: 'images/mochila.svg' }
+  { id: 1, nome: 'Fone de Ouvido', preco: 299.9, imagem: fone },
+  { id: 2, nome: 'Mouse', preco: 89.9, imagem: mouse },
+  { id: 3, nome: 'Teclado', preco: 149.9, imagem: teclado },
+  { id: 4, nome: 'Mochila', preco: 99.9, imagem: mochila }
 ]
 
 const busca = ref('')
